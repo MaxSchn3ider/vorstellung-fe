@@ -1,27 +1,56 @@
-# MaxVorstellung
+# 20.01.2025
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.10.
+---
 
-## Development server
+# Fullstack Learning Project – Angular (PrimeNG) & Spring Boot (JPA/Hibernate)
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+Hallo!
+Ich bin Max Schneider und dieses Projekt ist aus meinem Wunsch entstanden, **Fullstack-Entwicklung** besser zu verstehen – insbesondere die Kombination aus:
 
-## Code scaffolding
+- **Angular** für das Frontend
+- **PrimeNG** für UI-Komponenten
+- **Spring Boot** für das Backend
+- **JPA/Hibernate** für Datenbankzugriffe
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Das Projekt ist nicht produktiv gedacht, sondern dient ausschließlich als **Lern- und Übungsprojekt**, um moderne Webentwicklung end-to-end zu verstehen.
 
-## Build
+---
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+##  Ziel des Projekts
 
-## Running unit tests
+Ich wollte lernen:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+- Wie man ein Angular-Frontend mit Routing, Services, Models und PrimeNG-Komponenten aufbaut
+- Wie man ein Spring Boot API erstellt
+- Wie man Entities, Repositories und Services mit **JPA/Hibernate** modelliert
+- Wie Frontend und Backend sauber miteinander kommunizieren (REST)
+- Wie man CRUD-Operationen von der Datenbank bis zum UI umsetzt
 
-## Running end-to-end tests
+---
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+##  Technologien
 
-## Further help
+###  **Frontend**
+- Angular 19
+- TypeScript
+- PrimeNG UI Library
+- Angular Router
+- RxJS
+- HTTPClient Services
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+###  **Backend**
+- Spring Boot
+- Spring Web
+- Spring Data JPA
+- Hibernate
+- PostgreSQL
+
+---
+
+##  Architektur
+
+Frontend (Angular + PrimeNG)
+↓ REST API
+Backend (Spring Boot)
+↓ JPA / Hibernate
+Datenbank (Postgres)
