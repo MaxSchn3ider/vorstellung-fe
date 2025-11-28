@@ -1,0 +1,57 @@
+.bild {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 50px;
+  transition: all 0.5s ease;
+}
+
+.rounded-image {
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.small-image {
+  width: 300px;
+  height: 300px;
+  border-radius: 20%;
+  object-fit: cover;
+  margin-right: 20px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.timeline-container {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 60px;
+}
+
+.stichpunkte {
+  margin-top: 5%;
+}
+
+/* Progressbar Container */
+.progressbar {
+  display: flex;
+  margin: 20px auto;
+  width: 80%; /* Breite der ProgressBar */
+  text-align: center;
+}
+
+html {
+  scroll-behavior: smooth; /* generelles sanftes Scrollen */
+}
+
+#targetSection {
+  padding-top: 20px;
+  opacity: 1;
+  transition: opacity 1s ease-in-out;
+}
+
+#targetSection.scrolled-into-view {
+  opacity: 1;
+}
